@@ -1,0 +1,2 @@
+echo "guess_game" >> .gitignore
+echo ".DS_Store" >> .gitignore
